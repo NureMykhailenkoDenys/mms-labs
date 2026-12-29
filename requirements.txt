@@ -1,0 +1,8 @@
+faster-whisper
+numpy
+opencv-contrib-python
+pillow
+python-telegram-bot
+scipy
+sounddevice
+soundfile
